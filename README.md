@@ -59,15 +59,23 @@ One alternative to Global Max Pooling is Global Average Pooling. Global max pool
 
 <img src="Images/Simple_CNN_test_3.png" width="500">
 
-Next, I wanted to try increasing the number of epochs. The previous run looked like the accuracy was still increasing after 15 epochs, so I wanted to run the training again with more epochs to see how much that could improve the model. All it did was increase training but not test accuracy, so I decided to keep the number of epochs at 15. 
+To help with the variety of images, I added an image augmentation step to my model. All of the images in my model were selected from google images, and have a variety of sizes, number of animals, orientations, etc. This helps with the wide variety of images. I also tested this model with 30 epochs, because it looked like 15 epochs was not enough for this specific model. I can see that the model improves slightly with the addition of image augmentation, so I will keep this aspect in the model. 
 
 <img src="Images/Simple_CNN_test_4.png" width="500">
 
-To help with the variety of images, I added an image augmentation step to my model. All of the images in my model were selected from google images, and have a variety of sizes, number of animals, orientations, etc. This helps with the wide variety of images. I also tested this model to 30 epochs, because it looked like 15 epochs was not enough for this specific model. I can see that the model improves slightly with the addition of image augmentation, so I will keep this aspect in the model. 
+Next, I wanted to test what adding another convolution layer to the model would do. It increased the number of parameters but also increased the model's peformance slightly
 
 <img src="Images/Simple_CNN_test_5.png" width="500">
 
+I increased the number of filters, which allows the model to detect more complex patterns. This slightly increased the model's peformance.
 
+<img src="Images/Simple_CNN_test_6.png" width="500">
+
+I added a dropout layer to the model, which disabled a portion of the neurons during training. This helped reduce the overfitting issue. 
+
+<img src="Images/Simple_CNN_test_7.png" width="500">
+
+After repeatedly tuning this model, I was able to improve the training and test accuracy from 55% to 70%, and decreased the overfitting issue. There are more ways to improve this model, at this point I wanted to see if there was a better CNN model that could be used for this dataset. 
 
 
 Show model training procedure including hyper parameter tuning. Show any procedure for measuring train and/or test performances. Visualization of tracking overfitting.
