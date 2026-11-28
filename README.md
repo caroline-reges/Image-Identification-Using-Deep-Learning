@@ -51,16 +51,21 @@ From looking at the initial summary, and the initial accuracy, the first major p
 
 ## Simple CNN Hyperparameter Tuning
 
-The first issue I wanted to fix is that flatten was creating too many parameters in my model. So I replaced the flatten step with GlobalMaxPooling2D. This decreased the number of parameters at that step from 4 million to 4 thousand. This also made the test and training accuracy much closer to each other, but the overall accuracy decreased. 
+The first issue I wanted to fix is that flatten was creating too many parameters in my model. So I replaced the flatten step with GlobalMaxPooling2D. This decreased the number of parameters at that step from 4 million to 4 thousand. This made the test and training accuracy much closer to each other, and improved the test accuracy. 
 
 <img src="Images/Simple_CNN_test_2.png" width="500">
 
-Next, I wanted to try increasing the number of epochs. The previous run looked like the accuracy was still increasing after 15 epochs, so I wanted to run the training again with more epochs to see how much that could improve the model. All it did was increase training but not test accuracy, so I decided to keep the number of epochs at 15. 
+One alternative to Global Max Pooling is Global Average Pooling. Global max pooling takes the strongest activation feature from each image, but global average pooling takes the activations from the entire image. This model did not perform as well, so I will stick with global max pooling.
 
 <img src="Images/Simple_CNN_test_3.png" width="500">
 
-To help with the varieity of images, I added an image augmentation step to my model, to account for the variety of images that are used. 
+Next, I wanted to try increasing the number of epochs. The previous run looked like the accuracy was still increasing after 15 epochs, so I wanted to run the training again with more epochs to see how much that could improve the model. All it did was increase training but not test accuracy, so I decided to keep the number of epochs at 15. 
 
+<img src="Images/Simple_CNN_test_4.png" width="500">
+
+To help with the variety of images, I added an image augmentation step to my model. All of the images in my model were selected from google images, and have a variety of sizes, number of animals, orientations, etc. This helps with the wide variety of images. I also tested this model to 30 epochs, because it looked like 15 epochs was not enough for this specific model. I can see that the model improves slightly with the addition of image augmentation, so I will keep this aspect in the model. 
+
+<img src="Images/Simple_CNN_test_5.png" width="500">
 
 
 
