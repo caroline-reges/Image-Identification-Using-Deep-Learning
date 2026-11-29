@@ -45,8 +45,6 @@ For this project, I wanted to start with a simple CNN to get a baseline model to
 
 <img src="Images/Simple_CNN_Initial_Summary.png" width="500">
 
-<img src="Images/Simple_CNN_Initial_Accuracy.png" width="500">
-
 From looking at the initial summary, and the initial accuracy, the first major problem I can see is overfitting. While the training data builds a more accurate model as the number of epochs increases, that doesn't help increase the test data accuracy to much more than 60%. I can further see this because one layer contains over 4 million parameters, which was created because the layer before, the flatten layer, turns the feature map into a vector of 65,000 parameters. 
 
 ## Simple CNN Hyperparameter Tuning
