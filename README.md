@@ -75,6 +75,20 @@ I added a dropout layer to the model, which disabled a portion of the neurons du
 
 After repeatedly tuning this model, I was able to improve the training and test accuracy from 55% to 70%, and decreased the overfitting issue. There are more ways to improve this model, at this point I wanted to see if there was a better CNN model that could be used for this dataset. 
 
+## Second Model - MobileNetV2 Pretrained Model
+
+The second model I wanted to try was a pretrained model. I tried MobileNetV2 because it is known for being lightweight (uses fewer parameters) so it can run faster. It was also already trained on 1,000 different object types, so I thought it would work well for my images because the animals in my model are very common animals.  This model worked much better than the simple CNN. The main change I noticed is that there was overfitting, so I decided to decrease the number of epochs for future tests. 
+
+<img src="Images/MobileNetV2_test_1.png" width="500">
+
+## MobileNetV2 Hyperparameter Tuning
+
+I struggled to improve this model because it was already working so well. I tried similar methods to what I changed in my simple CNN, and while I could decrease overfitting, I couldn't improve the test accuracy. After researching my model, I learned that it was originally trained on 224x224 images, so I re-uploaded my images and changed them from 128x128 to 224x224, and that increased the test accuracy from 92% to 95%.
+
+<img src="Images/MobileNetV2_test_1.png" width="500">
+
+
+
 
 Show model training procedure including hyper parameter tuning. Show any procedure for measuring train and/or test performances. Visualization of tracking overfitting.
 
