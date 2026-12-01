@@ -79,6 +79,8 @@ After repeatedly tuning this model, I was able to improve the training and test 
 
 The second model I wanted to try was a pretrained model. I tried MobileNetV2 because it is known for being lightweight (uses fewer parameters) so it can run faster. It was also already trained on 1,000 different object types, so I thought it would work well for my images because the animals in my model are very common animals.  This model worked much better than the simple CNN. The main change I noticed is that there was overfitting, so I decided to decrease the number of epochs for future tests. 
 
+https://www.tensorflow.org/tutorials/images/transfer_learning
+
 <img src="Images/MobileNetV2_test_1.png" width="500">
 
 ## MobileNetV2 Hyperparameter Tuning
