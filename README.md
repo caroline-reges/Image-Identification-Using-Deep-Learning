@@ -88,17 +88,46 @@ I struggled to improve this model because it was already working so well. I trie
 <img src="Images/MobileNetV2_test_1.png" width="500">
 
 
+## Third Model - EfficientNetB0 Pretrained Model
+
+Another model I wanted to try was the EfficientNetB0 pretrained model. I liked this one because the setup was almost exactly the same as the previous model. It also has a high accuracy without major memory or computational demands. This model had the highest accuracy so far in the test data, so I decided not to tune the hyperparameters. 
+
+<img src="Images/EfficientNetB0_test_1.png" width="500">
+
+## Discussion and Conclusion
+
+In this project, I tested three different CNN models to try and categorize images of animals into 10 different categories. The pretrained models worked much better than my initial Simple CNN, but I'm sure with more hyperparameter tuning I could have continued to improve the model. 
+
+So far, I have only judged how well each model worked by looking at the model's accuracy. I wanted to further compare each model by looking at the loss, the precision, recall, F1 score, and to make a confusion matrix. 
+
+<p align="center">
+  <img src="Images/SimpleCNN_accuracy.png" width="45%">
+  <img src="Images/SimpleCNN_loss.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="Images/SimpleCNN_metrics.png" width="45%">
+  <img src="Images/SimpleCNN_confusion.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="Images/MobileNetV2_accuracy.png" width="45%">
+  <img src="Images/MobileNetV2_loss.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="Images/MobileNetV2_metrics.png" width="45%">
+  <img src="Images/MobileNetV2_confusion.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="Images/EfficientNetB0_accuracy.png" width="45%">
+  <img src="Images/EfficientNetB0_loss.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="Images/EfficientNetB0_metrics.png" width="45%">
+  <img src="Images/EfficientNetB0_confusion.png" width="45%">
+</p>
 
 
-Show model training procedure including hyper parameter tuning. Show any procedure for measuring train and/or test performances. Visualization of tracking overfitting.
-
-Results and Analysis: (15 pts)
-
-Does it have a summary of results and analysis?
-Does it have a proper visualization? (e.g. tables, graphs/plots, heat maps, statistics summary with interpretation etc)
-Does it use different kinds of evaluation metric properly? Also does it explain why they chose the metric?
-Does it iterate the training and evaluation process and improve the performance? Does it address selecting features through the iteration process?
-Did the author compare the results from the multiple models and did appropriate comparison?
-Discussion and Conclusion: (10 pts) Add your discussion on the results, ways to improve the results
-
-Overall presentation/writeup: (5 pts) Is writeup/presentation organized and clear?
