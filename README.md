@@ -110,6 +110,8 @@ So far, I have only judged how well each model worked by looking at the model's 
   <img src="Images/SimpleCNN_confusion.png" width="45%">
 </p>
 
+For my simple CNN, looking at my confusion matrix, I find it interesting that my model seems to have been the worst at categorizing dogs. It looks like dogs were frequently predicted to be every other animal type. Some of the biggest mistakes were that dogs were categorized as chickens, and that squirrels were categorized as spiders. I would have to look at those specific images to be sure, but I wonder if things in the background of the image, rather than the animal itself, could explain why they were frequently mis-categorized. Squirrels and spiders are both in trees, so that could explain why those images weren't categorized correctly.
+
 <p align="center">
   <img src="Images/MobileNetV2_accuracy.png" width="45%">
   <img src="Images/MobileNetV2_loss.png" width="45%">
@@ -120,6 +122,8 @@ So far, I have only judged how well each model worked by looking at the model's 
   <img src="Images/MobileNetV2_confusion.png" width="45%">
 </p>
 
+MobileNetV2 had a huge improvement over my simple CNN. It still showed some signs of overfitting, but had much higher accuracy than the previous model. There were still a few commonly mis-categorized animals, which were horses and sheep being categorized as cows. This would make sense because they are all farm animals, and likely were in the same environment. 
+
 <p align="center">
   <img src="Images/EfficientNetB0_accuracy.png" width="45%">
   <img src="Images/EfficientNetB0_loss.png" width="45%">
@@ -129,5 +133,11 @@ So far, I have only judged how well each model worked by looking at the model's 
   <img src="Images/EfficientNetB0_metrics.png" width="45%">
   <img src="Images/EfficientNetB0_confusion.png" width="45%">
 </p>
+
+This model worked the best, as it had the highest accuracy, low loss, and few animals that were mis-categorized. The only major difference I can see is that this model had a harder time categorizing cows than the MobileNetV2 model. 
+
+In the future, I'd like to continue to tune my simple CNN, to see what exactly my model needs to work as well as the pretrained models. I'd like to spend more time investigating the miscategorized images, to try and determine what issues my model has. 
+
+
 
 
